@@ -314,7 +314,7 @@ const SignupForm = ({ logo }) => {
 
 // Updated API functions to match backend
 const loginUser = async (credentials) => {
-  const response = await fetch('http://localhost:9000/auth/login', {
+  const response = await fetch('https://sourcecrowd-server.onrender.com/auth/login', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
@@ -332,7 +332,7 @@ const loginUser = async (credentials) => {
 };
 
 const signUpUser = async (userData) => {
-  const response = await fetch('http://localhost:9000/auth/signup', {
+  const response = await fetch('https://sourcecrowd-server.onrender.com/auth/signup', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'

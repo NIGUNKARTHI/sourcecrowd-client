@@ -28,7 +28,7 @@ const CampaignDetailPage = () => {
     const fetchCampaign = async () => {
       try {
         setLoading(true);
-        const response = await fetch(`http://localhost:9000/campaign/${id}`);
+        const response = await fetch(`https://sourcecrowd-server.onrender.com/campaign/${id}`);
         
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
@@ -156,7 +156,7 @@ const CampaignDetailPage = () => {
     if (!campaign || contributionAmount <= 0 || !contributorName.trim()) return;
 
     try {
-      const response = await fetch(`http://localhost:9000/campaign/update/${id}`, {
+      const response = await fetch(`https://sourcecrowd-server.onrender.com/campaign/update/${id}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
